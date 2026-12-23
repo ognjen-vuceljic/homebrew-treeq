@@ -1,8 +1,8 @@
 class Treeq < Formula
   desc "Keyboard-driven tree view for JSON and XML, in your terminal"
   homepage "https://github.com/ognjen-vuceljic/treeq"
-  url "https://github.com/ognjen-vuceljic/treeq/archive/refs/tags/v0.17.0.tar.gz"
-  sha256 "b748a6a3a6f7eaa2be93690770dd675de0528a2e9eafc50f6e4bb0fe3b6b0bd3"
+  url "https://github.com/ognjen-vuceljic/treeq/archive/refs/tags/v0.18.0.tar.gz"
+  sha256 "d148414dc461071e4fe806adffc4448bd32e45dc8f2907c7e58bc9bd32dcfee9"
   license "MIT"
   head "https://github.com/ognjen-vuceljic/treeq.git", branch: "main"
 
